@@ -86,7 +86,7 @@ export default function NoteDetailPage() {
         <button
           type="button"
           onClick={() => router.push("/notes")}
-          className="inline-flex items-center gap-1.5 text-xs opacity-80 hover:opacity-100"
+          className="inline-flex cursor-pointer items-center gap-1.5 text-xs opacity-80 hover:opacity-100"
         >
           <ArrowLeft className="h-3.5 w-3.5" /> Back to Vault
         </button>
@@ -97,7 +97,7 @@ export default function NoteDetailPage() {
               <button
                 type="button"
                 onClick={() => setEditing((v) => !v)}
-                className="rounded-xl border px-3 py-1.5 text-xs"
+                className="cursor-pointer rounded-xl border px-3 py-1.5 text-xs"
                 style={{ borderColor: "var(--border-subtle)" }}
               >
                 {editing ? "Cancel Edit" : "Edit"}
@@ -105,7 +105,7 @@ export default function NoteDetailPage() {
               <button
                 type="button"
                 onClick={handleReindex}
-                className="inline-flex items-center gap-1.5 rounded-xl border px-3 py-1.5 text-xs"
+                className="inline-flex cursor-pointer items-center gap-1.5 rounded-xl border px-3 py-1.5 text-xs"
                 style={{ borderColor: "var(--border-subtle)" }}
               >
                 <RefreshCw className="h-3.5 w-3.5 text-cyan-400" /> Reindex
@@ -113,14 +113,14 @@ export default function NoteDetailPage() {
               <button
                 type="button"
                 onClick={() => setShareOpen(true)}
-                className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-3 py-1.5 text-xs font-medium text-white hover:bg-indigo-500"
+                className="inline-flex cursor-pointer items-center gap-1.5 rounded-xl bg-indigo-600 px-3 py-1.5 text-xs font-medium text-white hover:bg-indigo-500"
               >
                 <Share2 className="h-3.5 w-3.5" /> Share
               </button>
               <button
                 type="button"
                 onClick={handleDelete}
-                className="inline-flex items-center gap-1.5 rounded-xl border border-rose-500/30 px-3 py-1.5 text-xs text-rose-400 hover:bg-rose-500/10"
+                className="inline-flex cursor-pointer items-center gap-1.5 rounded-xl border border-rose-500/30 px-3 py-1.5 text-xs text-rose-400 hover:bg-rose-500/10"
               >
                 <Trash2 className="h-3.5 w-3.5" /> Delete
               </button>
@@ -169,7 +169,7 @@ export default function NoteDetailPage() {
             <button
               type="button"
               onClick={handleSave}
-              className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-4 py-2 text-sm font-medium text-white hover:bg-indigo-500"
+              className="inline-flex cursor-pointer items-center gap-1.5 rounded-xl bg-indigo-600 px-4 py-2 text-sm font-medium text-white hover:bg-indigo-500"
             >
               <Save className="h-4 w-4" /> Save Changes
             </button>
